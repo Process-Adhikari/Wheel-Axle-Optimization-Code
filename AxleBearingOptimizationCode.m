@@ -1,6 +1,7 @@
 %This code is meant to give proper dimensional analysis of a bearing
 %system to find the most optimal design.
 %Units are in ft/in/ksi | Mohr Circle is in psi
+%User: Process Adhikari
 close all
 clc
 clear
